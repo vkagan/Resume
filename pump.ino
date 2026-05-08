@@ -7,7 +7,7 @@ int FORWARD_MS  = 20000; // 20 sec — pump water out (tank -> container)
 int BACKWARD_MS = 60000; // 60 sec — full refill (container -> tank)
 int PAUSE_MS    = 2000;
 
-const int NO_WATER = HIGH; // INPUT_PULLUP: dry = HIGH, wet = LOW
+const int NO_WATER = LOW; // capacitive sensor: dry = LOW, wet = HIGH
 
 void stopPump() {
   digitalWrite(IN1, LOW);
@@ -23,7 +23,7 @@ void setup() {
   pinMode(IN1, OUTPUT);
   pinMode(IN2, OUTPUT);
   pinMode(ENA, OUTPUT);
-  pinMode(SENSOR_PIN, INPUT_PULLUP);
+  pinMode(SENSOR_PIN, INPUT);
   Serial.begin(9600);
   stopPump();
   delay(2000);
