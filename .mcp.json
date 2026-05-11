@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "touchdesigner": {
+      "command": "node",
+      "args": ["/root/.claude/plugins/touchdesigner/mcp/dist/index.js"]
+    }
+  }
+}
